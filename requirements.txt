@@ -1,0 +1,10 @@
+openai
+langchain
+chromadb
+tiktoken
+streamlit
+PyPDF2
+python-docx
+sentence-transformers
+sqlite-utils
+transformers

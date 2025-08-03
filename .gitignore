@@ -1,0 +1,5 @@
+.env
+*.env
+*.streamlit/
+venv/
+__pycache__/
